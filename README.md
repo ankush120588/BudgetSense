@@ -1,2 +1,2 @@
 # Ai-Budget-Sense
-Minir Project
+Minor Project
